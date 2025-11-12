@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  robot-tests:
+    build:
+      context: ./robot-tests
+      dockerfile: Dockerfile
+    container_name: robot-framework-tests
+    volumes:
+      - ./robot-tests/results:/app/results
+      - ./robot-tests/tests:/app/tests
+    environment:
+      - DISPLAY=:99
+    networks:
+      - test-network
+    restart: "no"
+
+  playwright-tests:
+    build:
+      context: ./playwright-tests
+      dockerfile: Dockerfile
+    container_name: playwright-tests
+    volumes:
+      - ./playwright-tests/test-results:/app/test-results
+      - ./playwright-tests/tests:/app/tests
+    networks:
+      - test-network
+    restart: "no"
+
+networks:
+  test-network:
+    driver: bridge
+

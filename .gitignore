@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Robot Framework
+results/
+*.log
+*.html
+*.xml
+*.png
+output.xml
+log.html
+report.html
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+node_modules/
+*.png
+*.jpg
+*.jpeg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Relatórios
+image-comparison-report.json
+container-comparison-report.json
+execution-time-comparison-report.json
+
+# Docker
+.dockerignore
+

@@ -1,0 +1,6 @@
+robotframework==6.1.1
+robotframework-seleniumlibrary==6.1.1
+robotframework-requests==0.9.6
+robotframework-pabot==2.18.0
+selenium==4.15.2
+
